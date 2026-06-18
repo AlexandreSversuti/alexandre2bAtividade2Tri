@@ -1,0 +1,28 @@
+* {
+    box-sizing: border-box;
+}
+
+header {
+    height: 5rem;
+    width: 100%;
+    background-color: bisque;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+header h1 {
+    color: #4b2c06;
+    text-align: center;
+    transform: translateY(1rem);
+}
+
+main ul {
+    list-style: square;
+}
+
+main ol {
+    list-style: upper-alpha;
+}
+
+main img {
+    transform: scale(0.6);
+}
